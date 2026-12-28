@@ -44,3 +44,8 @@ O adaptador de API espera estas rotas REST, uma por coleção (`orcamentos`, `ma
 Para usar Supabase, Firebase ou outro serviço, escreva um adaptador com os mesmos 5 métodos (`listar`, `obter`, `salvar`, `remover`, `existe`). O resto do app continua igual.
 
 Para migrar o que já está no navegador, use o botão **Copiar backup (JSON)** e importe o resultado no banco.
+
+
+<a href="https://otleda.github.io/IE3D-PRICING-TOOL/" target="_blank" rel="noopener noreferrer">
+  Acessar sistema de precificação.
+</a>
