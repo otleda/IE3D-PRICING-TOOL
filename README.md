@@ -45,14 +45,9 @@ Para usar Supabase, Firebase ou outro serviço, escreva um adaptador com os mesm
 
 Para migrar o que já está no navegador, use o botão **Copiar backup (JSON)** e importe o resultado no banco.
 
-<html>
-	<head></head>
-	<body>
-		<a style="display: inline-flex; align-items: center; background: #3108B8; color: #00E5FF; padding: 14px 24px; border: 1px solid #00E5FF; border-radius: 8px; font-family: 'Orbitron', sans-serif; font-weight: 700; text-decoration: none; transition: all 0.3s ease;" href="https://otleda.github.io/IE3D-PRICING-TOOL/" target="_blank" rel="noopener noreferrer">
-  		Sistema de Precificação ↗
-		</a>		
-	</body>
-</html>
+
+<a href="https://otleda.github.io/IE3D-PRICING-TOOL/" target="_blank" rel="noopener noreferrer">Sistema de Precificação ↗ </a>		
+
 
 
 
