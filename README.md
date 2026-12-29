@@ -45,41 +45,16 @@ Para usar Supabase, Firebase ou outro serviço, escreva um adaptador com os mesm
 
 Para migrar o que já está no navegador, use o botão **Copiar backup (JSON)** e importe o resultado no banco.
 
-<html lang="pt-br">
-	<head>
-		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-	</head>
-	<style>
-		.btn-pricing {
-			display: inline-flex;
-			align-items: center;
-			background: #3108B8;
-			color: #00E5FF;
-			padding: 14px 24px;
-			border: 1px solid #00E5FF;
-			border-radius: 8px;
-			font-family: 'Orbitron', sans-serif;
-			font-weight: 700;
-			text-decoration: none;
-		  	transition: all 0.3s ease;
-			}
-		.btn-pricing:hover {
-  			background: #FF6B2B;
-  			color: #FFFFFF;
-  			border-color: #FF6B2B;
-  			transform: translateY(-2px);
-		}
-	</style>
+<html>
+	<head></head>
 	<body>
-		<a
-  			class="btn-pricing"
-  			href="https://otleda.github.io/IE3D-PRICING-TOOL/"
-  			target="_blank"
-  			rel="noopener noreferrer"
-		>
-  			Sistema de Precificação ↗
+		<a style="display: inline-flex; align-items: center; background: #3108B8; color: #00E5FF; padding: 14px 24px; border: 1px solid #00E5FF; border-radius: 8px; font-family: 'Orbitron', sans-serif; font-weight: 700; text-decoration: none; transition: all 0.3s ease;" href="https://otleda.github.io/IE3D-PRICING-TOOL/" target="_blank" rel="noopener noreferrer">
+  		Sistema de Precificação ↗
 		</a>		
 	</body>
 </html>
+
+
+
 
 
